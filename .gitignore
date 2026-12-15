@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.mp4
+*.mov
+*.heic
+*.jpg
+*.jpeg
+*.png
+*.wav
+*.zip
+qa-output/
+results/
+__pycache__/
+auth/
+credentials/
